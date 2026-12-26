@@ -4,6 +4,8 @@
 
 Two games for two friends in neighbouring plane seats. No internet, accounts or server.
 
+**[Play Row Games](https://byasb.github.io/row-games/)**
+
 Both phones type the same code (a flight number works well). Each phone uses it to build the same
 rounds by itself, so the phones never need to connect. Each shows half of a picture: if the halves
 line up, the phones are in sync.
