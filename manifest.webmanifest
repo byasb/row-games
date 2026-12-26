@@ -1,0 +1,15 @@
+{
+  "name": "Row Games",
+  "short_name": "Row Games",
+  "description": "Two games for the person in the next seat. No internet needed.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#20234f",
+  "theme_color": "#20234f",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
